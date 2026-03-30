@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FAQ & Help</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+        }
+        .faq {
+            background: white;
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .question {
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .answer {
+            display: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FAQ & Help</h1>
+</header>
+
+<div class="container">
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(0)">How do I create an account?</div><div class="answer">Click on Sign Up and fill your details.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(1)">How do I reset my password?</div><div class="answer">Click on Forgot Password and follow steps.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(2)">How do I contact support?</div><div class="answer">Email: support@example.com</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(3)">How do I update my profile?</div><div class="answer">Go to settings and click Edit Profile.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(4)">How can I change my email address?</div><div class="answer">Open account settings and update your email.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(5)">What should I do if my account is locked?</div><div class="answer">Contact support to unlock your account.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(6)">How do I delete my account?</div><div class="answer">Go to settings and select Delete Account.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(7)">How do I change my password?</div><div class="answer">Go to settings and select Change Password.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(8)">Why am I not receiving emails?</div><div class="answer">Check spam folder or verify your email.</div></div>
+
+    <div class="faq"><div class="question" onclick="toggleAnswer(9)">How long does support take to respond?</div><div class="answer">Usually within 24 hours.</div></div>
+
+</div>
+
+<script>
+    function toggleAnswer(index) {
+        let answers = document.getElementsByClassName("answer");
+        if (answers[index].style.display === "block") {
+            answers[index].style.display = "none";
+        } else {
+            answers[index].style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
